@@ -52,7 +52,9 @@ h1 { font-family: "Arial", "Inter", sans-serif; font-size: clamp(4rem, 7vw, 7.75
   border-block: 1px solid #53636d;
 }
 .credential-heading h2 { font-size: clamp(2rem, 3.5vw, 3.4rem); }
-.credential-heading p { margin: .7rem 0 1.7rem; color: #c1d0d8; }
+.credential-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .35rem 1rem; padding-bottom: 1.35rem; }
+.credential-download { color: #ffc48c; font-weight: 650; text-underline-offset: 4px; padding-block: .45rem; }
+.credential-heading p { margin: .7rem 0 0; color: #c1d0d8; }
 .credential-heading span { margin-inline: .3rem; }
 .credential-files { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.35rem; }
 .credential-files article { display: flex; flex-direction: column; border: 1px solid #60717e; background: #14212bf2; box-shadow: 0 10px 24px #05090c33; }

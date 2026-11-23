@@ -23,12 +23,13 @@ function syncCabinets() {
 comparison.addEventListener('modelchange', syncCabinets);
 layoutForm.addEventListener('input', clearEstimate);
 syncCabinets();
-document.querySelector('#plan-size').addEventListener('click', () => {
+function openPlanner() {
   const planner = document.querySelector('#layout-planner');
   planner.open = true;
   planner.scrollIntoView();
   planner.querySelector('summary').focus({ preventScroll: true });
-});
+}
+document.querySelector('#plan-size').addEventListener('click', openPlanner);
 
 layoutForm.addEventListener('submit', event => {
   event.preventDefault();
@@ -97,6 +98,30 @@ layoutForm.addEventListener('submit', event => {
     ...metrics.map(([label, value]) => label + ': ' + value),
   ].join('\n');
   useLayout.hidden = false;
+  const availableMm = Math.round(width * 1000) + 'x' + Math.round(height * 1000);
+  const series = seriesPicker.value.slice('spec-'.length);
+  history.replaceState(null, '', '#layout-' + [series, modelPicker.value, cabinetPicker.value, availableMm].join('/'));
 });
 
 useLayout.addEventListener('click', () => addModelToInquiry(layoutSummary));
+
+function restoreLayout() {
+  if (!location.hash.startsWith('#layout-')) return;
+  const [series, model, cabinet, space] = location.hash.slice('#layout-'.length).split('/');
+  const panel = panels.find(option => option.id === 'spec-' + series);
+  if (!panel || !/^\d{1,7}x\d{1,7}$/.test(space)) return;
+  const headers = Array.from(panel.querySelector('thead tr').cells).slice(1);
+  if (!headers.some(cell => cell.textContent === model)) return;
+  const sizes = Array.from(panel.querySelectorAll('[data-cabinet-mm]'), row => row.dataset.cabinetMm);
+  if (!sizes.includes(cabinet)) return;
+  const dimensions = space.split('x').map(Number);
+  if (!dimensions.every(mm => mm >= 1 && mm <= 1000000)) return;
+  showSeries(panel.id, model);
+  cabinetPicker.value = cabinet;
+  layoutForm.elements.width.value = dimensions[0] / 1000;
+  layoutForm.elements.height.value = dimensions[1] / 1000;
+  openPlanner();
+  layoutForm.requestSubmit();
+}
+restoreLayout();
+window.addEventListener('hashchange', restoreLayout);

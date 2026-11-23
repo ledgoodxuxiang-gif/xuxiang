@@ -1,0 +1,55 @@
+.series-intro { background: #162632; color: #f7f7f2; }
+.series-path { justify-content: start; gap: .7rem; margin: 0; padding: 1rem 0; border: 0; font-size: .875rem; color: #bdcbd3; }
+.series-path a { text-decoration: underline; text-underline-offset: 3px; }
+.series-hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-block: 1rem 2rem; }
+.series-copy h1 { max-width: 14ch; font-size: clamp(2.7rem, 5.2vw, 5.5rem); font-weight: 640; letter-spacing: -.055em; line-height: 1.02; }
+.series-copy p { max-width: 52ch; margin-top: 1.25rem; color: #d6e0e4; font-size: 1.06rem; }
+.series-actions { display: flex; align-items: center; gap: .7rem 1.2rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.series-actions a { font-weight: 650; text-underline-offset: 4px; }
+.series-actions .action { background: #ffb269; color: #132431; }
+.series-actions .action:hover { background: #ffc58d; }
+.series-image { max-width: 650px; width: 100%; justify-self: end; }
+.series-image img { display: block; width: 100%; height: auto; }
+.series-facts { display: grid; grid-template-columns: 1.25fr 1fr 1fr; margin: 0; border-top: 1px solid #53636d; }
+.series-facts div { padding: 1.1rem .75rem 1.25rem 0; }
+.series-facts dt { font-size: .875rem; color: #c3cfd4; }
+.series-facts dd { margin: .25rem 0 0; font-size: clamp(1rem,1.7vw,1.4rem); font-weight: 600; }
+.series-workbench { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem,6vw,6rem); align-items: start; padding-block: clamp(2.5rem,5vw,5rem); }
+.series-workbench h2, .series-quote h2 { font-size: clamp(1.9rem,3vw,3rem); letter-spacing: -.045em; }
+#models > p { margin-block: .8rem 1rem; max-width: 55ch; }
+.series-matrix { width: 100%; border-collapse: collapse; text-align: left; }
+.series-matrix :is(th,td) { padding: .68rem .55rem; border-bottom: 1px solid var(--rule); }
+.series-matrix thead { background: #e3e8e7; }
+.series-matrix thead th { font-size: .9rem; line-height: 1.35; }
+.series-matrix a { display: inline-block; color: var(--blue); text-underline-offset: 3px; }
+.series-source { color: var(--muted); font-size: .875rem; }
+.example { padding: clamp(1rem,2.5vw,2rem); background: #e6ebea; border-top: 3px solid #344c59; }
+.example-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.example-heading h2 { font-size: clamp(1.3rem,2vw,1.8rem); }
+.example-heading span, .example figcaption { font: .875rem/1.4 Consolas, monospace; }
+.example-heading span { font-weight: bold; }
+.example-stage { display: grid; place-items: center; background: #1c303e; padding: 1.2rem; margin-top: 1.1rem; }
+.example-wall { width: min(100%, 240px); outline: 1px solid #bacbd0; background-color: #89b6c6; background-image: linear-gradient(to right,#374f5c 1px,transparent 1px),linear-gradient(to top,#374f5c 1px,transparent 1px); background-size: calc(100% / var(--cols)) calc(100% / var(--rows)); }
+.example figcaption { margin-top: .5rem; color: var(--muted); }
+.example dl { margin: 1rem 0; }
+.example dl div { display: flex; justify-content: space-between; gap: .75rem; padding-block: .45rem; border-bottom: 1px solid #c3cccd; }
+.example dd { margin: 0; text-align: right; font-weight: 650; }
+.series-quote { background: #dce4e7; padding-block: clamp(2rem,4vw,4rem); }
+.quote-inner { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; align-items: center; }
+.quote-inner p { margin-top: .85rem; max-width: 63ch; }
+.quote-channels { display: grid; justify-items: start; gap: .8rem; justify-self: center; }
+.quote-channels address { font-style: normal; font-size: .93rem; color: var(--muted); }
+.series-footer nav { width: auto; padding: 0; border: 0; flex-wrap: wrap; justify-content: start; gap: .6rem 1.2rem; font-size: .9rem; }
+@media (max-width: 730px) {
+  .series-hero, .series-workbench, .quote-inner { grid-template-columns: minmax(0,1fr); }
+  .series-hero { gap: 1.3rem; padding: .4rem 0 1.5rem; }
+  .series-image { justify-self: start; max-width: 480px; }
+  .series-facts { grid-template-columns: 1fr; padding-block: .4rem; }
+  .series-facts div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: .5rem 0; }
+  .series-facts dd { margin: 0; text-align: right; }
+  .quote-channels { justify-self: start; }
+}
+@media (max-width: 420px) {
+  .series-matrix :is(th,td) { padding: .56rem .32rem; font-size: .875rem; }
+  .series-copy h1 { font-size: 2.8rem; }
+}
