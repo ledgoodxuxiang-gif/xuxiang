@@ -53,3 +53,21 @@
   .series-matrix :is(th,td) { padding: .56rem .32rem; font-size: .875rem; }
   .series-copy h1 { font-size: 2.8rem; }
 }
+
+/* Match the main site and keep product specifications readable on small screens. */
+body { --blue:#164b91; --paper:#fff; background:white; color:#101b2c; }
+.mast .logo {background:url("../assets/xuxiang-logo.png") center / 132% auto no-repeat;mix-blend-mode:normal}
+.series-intro {background:#0c1d33}
+.series-actions .action, .mast .action, .quote-channels .action {background:#195397;color:white}
+.series-actions .action:hover, .mast .action:hover, .quote-channels .action:hover {background:#1262bb;color:white}
+.series-copy h1 {max-width:16ch}
+.series-matrix thead, .example, .series-quote {background:#f1f5fa}
+.series-matrix a,.buyer a {color:#164b91;text-decoration:underline;text-underline-offset:3px}
+.spec-line {line-height:1.85}
+.buyer {padding:clamp(2rem,4vw,4rem) 0;border-top:1px solid #dce5ef}
+.buyer h2 {font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.18;letter-spacing:-.035em}
+.buyer h3 {margin-top:1.6rem;line-height:1.3}
+.buyer p {max-width:80ch;margin:.75rem 0;line-height:1.7}
+#models,#layouts,#quote {scroll-margin-top:110px}
+.series-workbench > *, .series-hero > * {min-width:0}
+@media(max-width:550px){.series-matrix {table-layout:fixed;overflow-wrap:anywhere}.series-matrix th:first-child{width:26%}.series-matrix thead th{font-size:.8rem}.series-copy h1{font-size:clamp(2rem,10vw,2.8rem)}.example-heading{flex-wrap:wrap}.series-footer{flex-wrap:wrap}}

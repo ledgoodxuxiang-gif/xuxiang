@@ -4,6 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>XUXIANG DISPLAY | Commercial & Rental LED Display Manufacturer</title>
+  <meta name="description" content="Compare 25 indoor and outdoor LED display models from Xuxiang in Shenzhen. Check pixel pitch, download cabinet specifications and size a video wall for a quote.">
+  <link rel="canonical" href="https://xuxiang.pro/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -1318,6 +1320,13 @@
   }
   .eng-pill:hover { background: var(--accent); transform: translateY(-2px); }
   .status-dot { width: 8px; height: 8px; border-radius: 50%; background: #34D399; }
+
+  .guide-link {color:var(--accent);font-weight:550;font-size:13px;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+  .series-more {display:inline-flex;align-items:center;align-self:flex-start;min-height:40px;margin-top:8px;color:var(--accent);font-size:14px;font-weight:600}
+  .series-more:hover, .series-more:focus-visible {text-decoration:underline;text-underline-offset:4px}
+  #calculator {scroll-margin-top:86px}
+  #fitNote {font-size:14px;line-height:1.6;color:var(--accent);font-weight:600;margin-top:16px}
+  #calcTransfer:disabled {opacity:.48;cursor:not-allowed}
 </style>
 </head>
 <body>
@@ -1340,21 +1349,21 @@
       <div class="nav-item">
         <a href="#page3" class="nav-link" data-i18n="nav_products">Products ▾</a>
         <div class="nav-dropdown">
-          <a href="#page3" class="dropdown-link" onclick="selectSeries('S1')">
+          <a href="products/indoor-rental.html" class="dropdown-link">
             <span class="dropdown-title" data-i18n="s1_title">Indoor Rental Series</span>
             <span class="dropdown-desc">9 Models · P1.25 – P4.81 · ±10° Curve</span>
           </a>
-          <a href="#page3" class="dropdown-link" onclick="selectSeries('S2')">
+          <a href="products/outdoor-rental.html" class="dropdown-link">
             <span class="dropdown-title" data-i18n="s2_title">Outdoor Rental Series</span>
             <span class="dropdown-desc">4 Models · P2.604 – P4.81 · IP65 4000 nits</span>
           </a>
-          <a href="#page3" class="dropdown-link" onclick="selectSeries('S3')">
+          <a href="products/indoor-fixed.html" class="dropdown-link">
             <span class="dropdown-title" data-i18n="s3_title">Indoor Fixed Series</span>
             <span class="dropdown-desc">5 Models · P1.25 – P2.5 · 4:3 Front Service</span>
           </a>
-          <a href="#page3" class="dropdown-link" onclick="selectSeries('S4')">
+          <a href="products/outdoor-fixed.html" class="dropdown-link">
             <span class="dropdown-title" data-i18n="s4_title">Outdoor Fixed Series</span>
-            <span class="dropdown-desc">7 Models · P2.5 – P10.0 · 960×960 Steel</span>
+            <span class="dropdown-desc">7 Models · P2.5 – P10 · 960×960 Steel</span>
           </a>
         </div>
       </div>
@@ -1367,7 +1376,7 @@
           </a>
           <a href="#page4" class="dropdown-link" onclick="setActiveApp(1)">
             <span class="dropdown-title" data-i18n="app1_title">Keynote & Touring Stage</span>
-            <span class="dropdown-desc">Fast-lock 500×1000 · 7680Hz camera ready</span>
+            <span class="dropdown-desc">Fast-lock 500×1000 · 3840 Hz</span>
           </a>
           <a href="#page4" class="dropdown-link" onclick="setActiveApp(3)">
             <span class="dropdown-title" data-i18n="app3_title">Landmark 3D Facade</span>
@@ -1375,7 +1384,7 @@
           </a>
           <a href="#calculator" class="dropdown-link">
             <span class="dropdown-title" data-i18n="nav_calc">Sizing & Power Calculator</span>
-            <span class="dropdown-desc">Cabinet matrix, kW load & breaker amps</span>
+            <span class="dropdown-desc">Cabinet matrix, kW load & estimated current</span>
           </a>
         </div>
       </div>
@@ -1422,9 +1431,7 @@
           <span data-i18n="hero_eyebrow">2026 OFFICIAL LED ARCHITECTURE · DIRECT FACTORY</span>
         </div>
         <h1 class="hero-title" data-i18n="hero_title">Precision LED Display Systems Engineered for Global Projects</h1>
-        <p class="hero-desc" data-i18n="hero_desc">
-          Shenzhen Xuxiang Guangxian Optoelectronics manufactures 25 standardized rental and fixed-installation LED models—verified through 72-hour dynamic burn-in, CNC cabinet flatness ≤0.1mm, and broadcast-grade 7680Hz PWM refresh.
-        </p>
+        <p class="hero-desc" data-i18n="hero_desc">Compare 25 indoor and outdoor LED displays for permanent installations and rental stages. Choose a pixel pitch, check the cabinet layout and request a quote from our Shenzhen factory.</p>
         <div class="hero-btns">
           <a href="#page3" class="btn-primary" data-i18n="hero_cta_1">Explore 25 Official Models →</a>
           <a href="#calculator" class="btn-secondary-light" data-i18n="hero_cta_2">Project Load Calculator</a>
@@ -1499,8 +1506,9 @@
           <div class="series-tags">
             <span class="mini-tag">±10° Curve</span>
             <span class="mini-tag">500–800 nits</span>
-            <span class="mini-tag">7680Hz</span>
+            <span class="mini-tag">3840 Hz</span>
           </div>
+          <a class="series-more" href="products/indoor-rental.html" onclick="event.stopPropagation()" data-i18n="series_more">Series details &amp; specs →</a>
         </div>
       </article>
 
@@ -1519,6 +1527,7 @@
             <span class="mini-tag">4000 nits</span>
             <span class="mini-tag">5000:1</span>
           </div>
+          <a class="series-more" href="products/outdoor-rental.html" onclick="event.stopPropagation()" data-i18n="series_more">Series details &amp; specs →</a>
         </div>
       </article>
 
@@ -1531,12 +1540,14 @@
         <div class="series-body">
           <h3 class="series-name" data-i18n="s3_title">Indoor Commercial Fixed</h3>
           <div class="series-pitch">P1.25 – P2.5 · 320×160mm Module</div>
-          <p class="series-meta" data-i18n="s3_desc">640×480mm 4:3 golden-ratio die-cast cabinet for native 16:9 2K/4K/8K walls. Magnetic front service, 160° viewing angle, fanless silent cooling (260W/m² avg).</p>
+          <p class="series-meta" data-i18n="s3_desc">640 × 480 mm cabinets with magnetic front service and fanless cooling. A 4 × 3 layout forms a 16:9 screen. Resolution depends on pixel pitch.</p>
           <div class="series-tags">
             <span class="mini-tag">4:3 to 16:9</span>
             <span class="mini-tag">Front Mag</span>
             <span class="mini-tag">Fanless</span>
           </div>
+          <a class="series-more" href="products/indoor-fixed.html" onclick="event.stopPropagation()" data-i18n="series_more">Series details &amp; specs →</a>
+          <a href="products/p1-53-indoor-led-display.html" class="guide-link" onclick="event.stopPropagation()" data-i18n="model_guide">P1.53 boardroom guide →</a>
         </div>
       </article>
 
@@ -1548,13 +1559,14 @@
         </div>
         <div class="series-body">
           <h3 class="series-name" data-i18n="s4_title">Outdoor Advertising Fixed</h3>
-          <div class="series-pitch">P2.5 – P10.0 · 320×160 &amp; 192×192</div>
+          <div class="series-pitch">P2.5 – P10 · 320×160 &amp; 192×192</div>
           <p class="series-meta" data-i18n="s4_desc">Industrial 960×960mm anti-corrosion cold-rolled steel cabinet with rear double-door louvered convection cooling, IP65 salt-mist protection, and 3600–5000 nits.</p>
           <div class="series-tags">
             <span class="mini-tag">960×960 Steel</span>
             <span class="mini-tag">3600–5000 nits</span>
             <span class="mini-tag">IP65</span>
           </div>
+          <a class="series-more" href="products/outdoor-fixed.html" onclick="event.stopPropagation()" data-i18n="series_more">Series details &amp; specs →</a>
         </div>
       </article>
     </div></div>
@@ -1592,9 +1604,7 @@
         <div class="sec-eyebrow" data-i18n="p4_eyebrow">04 / INDUSTRY APPLICATIONS &amp; SIZING</div>
         <h2 class="sec-title" data-i18n="p4_title">Engineered Around Real Viewing Environments</h2>
       </div>
-      <p class="sec-lead" data-i18n="p4_lead">
-        Inspect our four primary deployment categories and calculate exact cabinet counts, resolution, power consumption, and circuit breaker capacity below.
-      </p>
+      <p class="sec-lead" data-i18n="p4_lead">Explore four applications, then check the cabinet layout, resolution and estimated power for your space.</p>
     </div>
 
     <!-- 4-Column Horizontal Expanding Accordion -->
@@ -1607,9 +1617,9 @@
             <h3 class="app-title"><button type="button" class="app-trigger" aria-controls="app-details-0" aria-expanded="false" data-i18n="app0_title">Command Centers &amp; Executive Boardrooms</button></h3>
             <div class="app-details" id="app-details-0" inert>
               <div class="app-expanded-title" aria-hidden="true" data-i18n="app0_title">Command Centers &amp; Executive Boardrooms</div>
-              <p class="app-desc" data-i18n="app0_desc">Pixel-to-pixel 4K/8K fine-pitch walls with zero-fan silent passive cooling, 160° wide viewing angles, and magnetic front servicing for tight wall-mount depths.</p>
+              <p class="app-desc" data-i18n="app0_desc">Choose a pitch to suit the nearest seat and the detail in your presentations. Front service allows module access from the room.</p>
               <div class="app-spec-pills">
-                <span class="app-pill">P1.25 / P1.538 / P1.86</span>
+                <span class="app-pill">P1.25 / P1.53 / P1.86</span>
                 <span class="app-pill">Viewing ≥ 1.25–3.0m</span>
                 <span class="app-pill">640×480 Die-Cast</span>
               </div>
@@ -1627,7 +1637,7 @@
             <h3 class="app-title"><button type="button" class="app-trigger" aria-controls="app-details-1" aria-expanded="false" data-i18n="app1_title">Global Keynotes &amp; Indoor Touring Stages</button></h3>
             <div class="app-details" id="app-details-1" inert>
               <div class="app-expanded-title" aria-hidden="true" data-i18n="app1_title">Global Keynotes &amp; Indoor Touring Stages</div>
-              <p class="app-desc" data-i18n="app1_desc">Seamless curved backdrops (-10° to +10°) with 3840–7680Hz camera-safe refresh and 16-bit grayscale—eliminating scan lines and moiré under broadcast cameras.</p>
+              <p class="app-desc" data-i18n="app1_desc">Indoor rental cabinets support ±10° curves and 3840 Hz refresh. Check the planned camera settings before the show.</p>
               <div class="app-spec-pills">
                 <span class="app-pill">P2.604 / P2.976 / P3.91</span>
                 <span class="app-pill">Viewing ≥ 3.0–6.0m</span>
@@ -1685,7 +1695,7 @@
       <div class="calc-left">
         <div class="sec-eyebrow" style="margin-bottom:8px;" data-i18n="calc_eyebrow">ENGINEERING TOOL</div>
         <h3 class="calc-title" data-i18n="calc_title">Screen Sizing &amp; Electrical Load Calculator</h3>
-        <p class="calc-sub" data-i18n="calc_sub">Compute exact cabinet matrix, native resolution, optimal viewing distance, and circuit breaker safety rating directly from our 2026 technical manual.</p>
+        <p class="calc-sub" data-i18n="calc_sub">Enter the space available after allowing for framing and installation clearance. The largest complete cabinet grid that fits is shown below.</p>
 
         <div class="form-grid">
           <div class="field full">
@@ -1702,12 +1712,12 @@
             <select id="calcModel" onchange="runCalculator()"></select>
           </div>
           <div class="field">
-            <label for="calcWidth" data-i18n="lbl_width">Target Width (meters)</label>
-            <input type="number" id="calcWidth" value="6.0" min="0.5" max="60" step="0.5" oninput="runCalculator()" />
+            <label for="calcWidth" data-i18n="lbl_width">Available width (m)</label>
+            <input type="number" id="calcWidth" value="6.0" min="0.001" max="60" step="0.001" oninput="runCalculator()" />
           </div>
           <div class="field">
-            <label for="calcHeight" data-i18n="lbl_height">Target Height (meters)</label>
-            <input type="number" id="calcHeight" value="3.5" min="0.5" max="30" step="0.5" oninput="runCalculator()" />
+            <label for="calcHeight" data-i18n="lbl_height">Available height (m)</label>
+            <input type="number" id="calcHeight" value="3.5" min="0.001" max="30" step="0.001" oninput="runCalculator()" />
           </div>
           <div class="field">
             <label for="calcCabOpt" data-i18n="lbl_cab">Cabinet Format</label>
@@ -1727,7 +1737,7 @@
         <div>
           <div class="calc-results-grid">
             <div class="res-card highlight">
-              <div class="res-label" data-i18n="res_matrix">Snapped Dimensions &amp; Cabinets</div>
+              <div class="res-label" data-i18n="res_matrix">Screen size &amp; cabinet count</div>
               <div class="res-val" id="outDim">—</div>
               <div class="res-sub" id="outCabs">—</div>
             </div>
@@ -1742,19 +1752,17 @@
               <div class="res-sub" id="outPowerSub">—</div>
             </div>
             <div class="res-card highlight">
-              <div class="res-label" data-i18n="res_breaker">Safety Breaker Current (1.25×)</div>
+              <div class="res-label" data-i18n="res_breaker">Estimated current (1.25×)</div>
               <div class="res-val" id="outAmps">—</div>
               <div class="res-sub" id="outViewDist">—</div>
             </div>
           </div>
 
-          <div class="formula-note" id="formulaNote">
-            Viewing Distance: L ≥ P (mm), Min L ≈ P × 0.8m<br/>
-            Safety Current (A) = (Area × Pmax / Voltage) × 1.25 (cold-start surge margin)
-          </div>
+          <p id="fitNote" role="status"></p>
+          <div class="formula-note" id="formulaNote" data-i18n="formula_note">Power is estimated from display area. Current is estimated at 1.25 × peak watts ÷ voltage. Have an electrician confirm circuit protection and distribution.</div>
         </div>
 
-        <button class="btn-accent" onclick="sendCalcToRfq()" data-i18n="btn_send_calc">Transfer Configuration to Engineering Quote →</button>
+        <button id="calcTransfer" class="btn-accent" onclick="sendCalcToRfq()" data-i18n="btn_send_calc">Transfer Configuration to Engineering Quote →</button>
       </div>
     </div>
   </div>
@@ -1808,7 +1816,7 @@
         <h3 class="base-title" data-i18n="b2_title">Broadcast PWM Driver &amp; Grayscale</h3>
         <ul class="base-list">
           <li data-i18n="b2_1">High-order PWM constant-current driver IC with built-in blanking to eliminate ghosting and cross-talk.</li>
-          <li data-i18n="b2_2">Standard ≥3840Hz refresh (upgradable to 7680Hz), 60fps frame rate—clean under smartphone and broadcast cameras.</li>
+          <li data-i18n="b2_2">Indoor rental and outdoor fixed displays run at 3840 Hz. Outdoor rental supports ≥7680 Hz. Indoor fixed displays support ≥3840 Hz with a 7680 Hz option.</li>
           <li data-i18n="b2_3">14–16 bit (65,536-level) grayscale preserves low-brightness shadow transitions without color banding.</li>
         </ul>
       </div>
@@ -1862,7 +1870,7 @@
             </div>
             <div class="field">
               <label for="rfqModel" data-i18n="f_model">Target Series / Model</label>
-              <input type="text" id="rfqModel" placeholder="e.g. P3.91 Outdoor Rental / P1.538 Fixed" />
+              <input type="text" id="rfqModel" placeholder="e.g. P3.91 Outdoor Rental / P1.53 Fixed" />
             </div>
             <div class="field">
               <label for="rfqSize" data-i18n="f_size">Screen Dimensions (W × H)</label>
@@ -1901,10 +1909,11 @@
       <div>
         <div class="footer-h" data-i18n="footer_p">Product Series</div>
         <ul class="footer-links">
-          <li><a href="#page3" onclick="selectSeries('S1')">Series 01 · Indoor Rental (9)</a></li>
-          <li><a href="#page3" onclick="selectSeries('S2')">Series 02 · Outdoor Rental (4)</a></li>
-          <li><a href="#page3" onclick="selectSeries('S3')">Series 03 · Indoor Fixed (5)</a></li>
-          <li><a href="#page3" onclick="selectSeries('S4')">Series 04 · Outdoor Fixed (7)</a></li>
+          <li><a href="products/indoor-rental.html">Series 01 · Indoor Rental (9)</a></li>
+          <li><a href="products/outdoor-rental.html">Series 02 · Outdoor Rental (4)</a></li>
+          <li><a href="products/indoor-fixed.html">Series 03 · Indoor Fixed (5)</a></li>
+          <li><a href="products/p1-53-indoor-led-display.html" data-i18n="model_guide">P1.53 boardroom guide →</a></li>
+          <li><a href="products/outdoor-fixed.html">Series 04 · Outdoor Fixed (7)</a></li>
         </ul>
       </div>
       <div>
@@ -1949,6 +1958,7 @@
       <img id="drawerImg" src="" alt="LED Cabinet Studio Photo" />
     </div>
     <p id="drawerPos" style="font-size:13.5px;color:var(--ink-2);margin-bottom:18px;line-height:1.6;"></p>
+    <a id="drawerPDF" class="series-more" data-i18n="drawer_pdf" download>Download series data sheet (PDF)</a>
     <div class="drawer-specs" id="drawerSpecRows"></div>
   </div>
   <div class="drawer-foot">
@@ -2004,26 +2014,26 @@ const MODELS = [
   { id:"S1-P4.81", series:"S1", seriesName:"Indoor Stage Rental", seriesNameZh:"室内舞台租赁屏", model:"P4.81", pitch:4.81, density:"43,264", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"104×104", res1000:"104×208", bright:"500–800", dist:5.0, pmax:800, pavg:320, ip:"IP30", weight:"7.5 / 13.5 kg", opt:"±10° Curve Lock · 7680Hz", pos:"Economical large-format indoor arena & concert side-wing screens", posZh:"大型室内体育馆与演唱会经济型副屏/大背景" },
 
   // Series 02: Outdoor Stage Rental (4 models)
-  { id:"S2-P2.604", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P2.604", pitch:2.604, density:"147,456", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"192×192", res1000:"192×384", bright:"4000", dist:3.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"5000:1 Contrast · Flight Case", pos:"Close-range outdoor luxury launch & daylight auto show", posZh:"户外近景精品发布会与露天车展旗舰" },
-  { id:"S2-P2.976", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P2.976", pitch:2.976, density:"112,896", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"168×168", res1000:"168×336", bright:"4000", dist:3.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"5000:1 Contrast · Flight Case", pos:"Premium open-air touring concerts & outdoor roadshows", posZh:"高端露天演艺与精品户外路演" },
-  { id:"S2-P3.91", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P3.91", pitch:3.91, density:"65,410", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"128×128", res1000:"128×256", bright:"4000", dist:4.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"Global Bestseller · IP65", pos:"Global outdoor rental bestseller balancing 4m clarity and touring durability", posZh:"全球户外演艺租赁标配销量王，抗造易转场" },
-  { id:"S2-P4.81", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P4.81", pitch:4.81, density:"43,264", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"104×104", res1000:"104×208", bright:"4000", dist:5.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"-20°C~60°C · IP65", pos:"Large-scale music festival main stage & outdoor sports events", posZh:"万人露天音乐节主屏与大型体育赛事经济大屏" },
+  { id:"S2-P2.604", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P2.604", pitch:2.604, density:"147,456", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"192×192", res1000:"192×384", bright:"≥4000", dist:3.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"5000:1 Contrast · Flight Case", pos:"Close-range outdoor luxury launch & daylight auto show", posZh:"户外近景精品发布会与露天车展旗舰" },
+  { id:"S2-P2.976", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P2.976", pitch:2.976, density:"112,896", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"168×168", res1000:"168×336", bright:"≥4000", dist:3.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"5000:1 Contrast · Flight Case", pos:"Premium open-air touring concerts & outdoor roadshows", posZh:"高端露天演艺与精品户外路演" },
+  { id:"S2-P3.91", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P3.91", pitch:3.91, density:"65,410", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"128×128", res1000:"128×256", bright:"≥4000", dist:4.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"Global Bestseller · IP65", pos:"Global outdoor rental bestseller balancing 4m clarity and touring durability", posZh:"全球户外演艺租赁标配销量王，抗造易转场" },
+  { id:"S2-P4.81", series:"S2", seriesName:"Outdoor Stage Rental", seriesNameZh:"户外舞台租赁屏", model:"P4.81", pitch:4.81, density:"43,264", module:"250×250mm", cab:"500×500 / 500×1000mm", res500:"104×104", res1000:"104×208", bright:"≥4000", dist:5.0, pmax:800, pavg:320, ip:"IP65", weight:"Die-Cast IP65", opt:"-20°C~60°C · IP65", pos:"Large-scale music festival main stage & outdoor sports events", posZh:"万人露天音乐节主屏与大型体育赛事经济大屏" },
 
   // Series 03: Indoor Commercial Fixed (5 models)
   { id:"S3-P1.25", series:"S3", seriesName:"Indoor Commercial Fixed", seriesNameZh:"室内商显固装屏", model:"P1.25", pitch:1.25, density:"640,000", module:"320×160mm", cab:"640×480mm (4:3)", res500:"512×384", res1000:"—", bright:"500–800", dist:1.25, pmax:650, pavg:260, ip:"IP30", weight:"60mm Ultra-Slim", opt:"Magnetic Front · Fanless · GOB Opt.", pos:"Flagship fine-pitch for emergency command centers & broadcast studios", posZh:"指挥调度中心与广电演播室微间距旗舰" },
-  { id:"S3-P1.538", series:"S3", seriesName:"Indoor Commercial Fixed", seriesNameZh:"室内商显固装屏", model:"P1.538", pitch:1.538, density:"426,808", module:"320×160mm", cab:"640×480mm (4:3)", res500:"416×312", res1000:"—", bright:"500–800", dist:1.53, pmax:650, pavg:260, ip:"IP30", weight:"60mm Ultra-Slim", opt:"Magnetic Front · Fanless · 160°", pos:"Executive boardrooms, monitoring centers & 4K native video walls", posZh:"高端会议室与政企监控中心主力4K屏" },
+  { id:"S3-P1.538", series:"S3", seriesName:"Indoor Commercial Fixed", seriesNameZh:"室内商显固装屏", model:"P1.53", pitch:1.538, density:"426,808", module:"320×160mm", cab:"640×480mm (4:3)", res500:"416×312", res1000:"—", bright:"500–800", dist:1.53, pmax:650, pavg:260, ip:"IP30", weight:"60mm Ultra-Slim", opt:"Magnetic Front · Fanless · 160°", pos:"Boardrooms and monitoring centers · 416 × 312 px per cabinet", posZh:"会议室与监控中心 · 每箱 416 × 312 像素" },
   { id:"S3-P1.86", series:"S3", seriesName:"Indoor Commercial Fixed", seriesNameZh:"室内商显固装屏", model:"P1.86", pitch:1.86, density:"288,906", module:"320×160mm", cab:"640×480mm (4:3)", res500:"344×258", res1000:"—", bright:"500–800", dist:1.86, pmax:650, pavg:260, ip:"IP30", weight:"60mm Ultra-Slim", opt:"Magnetic Front · Fanless · 160°", pos:"Commercial showrooms, corporate auditoriums & flagship retail", posZh:"商业展厅与大型报告厅高性价比主力" },
   { id:"S3-P2.0", series:"S3", seriesName:"Indoor Commercial Fixed", seriesNameZh:"室内商显固装屏", model:"P2.0", pitch:2.0, density:"250,000", module:"320×160mm", cab:"640×480mm (4:3)", res500:"320×240", res1000:"—", bright:"500–800", dist:2.0, pmax:650, pavg:260, ip:"IP30", weight:"60mm Ultra-Slim", opt:"Magnetic Front · Fanless · 160°", pos:"Museums, planning halls & multi-function lecture halls", posZh:"展馆大屏、规划馆与多功能大厅" },
   { id:"S3-P2.5", series:"S3", seriesName:"Indoor Commercial Fixed", seriesNameZh:"室内商显固装屏", model:"P2.5", pitch:2.5, density:"160,000", module:"320×160mm", cab:"640×480mm (4:3)", res500:"256×192", res1000:"—", bright:"500–800", dist:2.5, pmax:650, pavg:260, ip:"IP30", weight:"60mm Ultra-Slim", opt:"Magnetic Front · Fanless · 160°", pos:"Wall-mounted commercial signage & economical conference rooms", posZh:"商显壁挂大屏与经济型会议室标配" },
 
   // Series 04: Outdoor Advertising Fixed (7 models)
   { id:"S4-P2.5", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P2.5", pitch:2.5, density:"160,000", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"384×384", res1000:"—", bright:"≥4500", dist:2.5, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · Salt-Mist Proof", pos:"Close-range outdoor flagship street signage & luxury storefront", posZh:"户外近景商业街旗舰广告屏" },
-  { id:"S4-P3", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P3.0", pitch:3.0, density:"111,111", module:"192×192mm (5×5)", cab:"960×960mm Steel", res500:"320×320", res1000:"—", bright:"≥5000", dist:3.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"25 Modules/Cab (192 Arch)", pos:"High-brightness pedestrian street & premium commercial fascia", posZh:"高端商业街牌与高穿透力门头屏（192模组架构）" },
-  { id:"S4-P4", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P4.0", pitch:4.0, density:"62,500", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"240×240", res1000:"—", bright:"4500–5000", dist:4.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · 90° 3D Ready", pos:"Core outdoor billboard champion for malls and naked-eye 3D facades", posZh:"户外广告大牌与商圈裸眼3D建筑外墙王牌" },
-  { id:"S4-P5", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P5.0", pitch:5.0, density:"40,000", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"192×192", res1000:"—", bright:"4500–5000", dist:5.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · Louvered Cooling", pos:"Standard building exterior wall & plaza digital billboard", posZh:"楼宇外墙标配与城市广场数字广告牌" },
-  { id:"S4-P6", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P6.0", pitch:6.0, density:"27,777", module:"192×192mm (5×5)", cab:"960×960mm Steel", res500:"160×160", res1000:"—", bright:"4000–4500", dist:6.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"25 Modules/Cab (192 Arch)", pos:"Cost-effective mid-to-long range plaza advertising billboard", posZh:"高性价比中远距户外广告大牌（192模组架构）" },
-  { id:"S4-P8", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P8.0", pitch:8.0, density:"15,625", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"120×120", res1000:"—", bright:"4000–4500", dist:8.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · Typhoon Rated", pos:"Highway unipole billboards & long-distance urban landmarks", posZh:"高速公路单立柱高炮与远距离地标大屏" },
-  { id:"S4-P10", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P10.0", pitch:10.0, density:"10,000", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"96×96", res1000:"—", bright:"3600–4000", dist:10.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · Ultra-Long View", pos:"Massive rooftop billboards & expressway signage (10m–50m+)", posZh:"超大面积楼顶广告与高速超远距标志屏" }
+  { id:"S4-P3", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P3", pitch:3.0, density:"111,111", module:"192×192mm (5×5)", cab:"960×960mm Steel", res500:"320×320", res1000:"—", bright:"≥5000", dist:3.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"25 Modules/Cab (192 Arch)", pos:"High-brightness pedestrian street & premium commercial fascia", posZh:"高端商业街牌与高穿透力门头屏（192模组架构）" },
+  { id:"S4-P4", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P4", pitch:4.0, density:"62,500", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"240×240", res1000:"—", bright:"4500–5000", dist:4.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · 90° 3D Ready", pos:"Core outdoor billboard champion for malls and naked-eye 3D facades", posZh:"户外广告大牌与商圈裸眼3D建筑外墙王牌" },
+  { id:"S4-P5", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P5", pitch:5.0, density:"40,000", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"192×192", res1000:"—", bright:"4500–5000", dist:5.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · Louvered Cooling", pos:"Standard building exterior wall & plaza digital billboard", posZh:"楼宇外墙标配与城市广场数字广告牌" },
+  { id:"S4-P6", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P6", pitch:6.0, density:"27,777", module:"192×192mm (5×5)", cab:"960×960mm Steel", res500:"160×160", res1000:"—", bright:"4000–4500", dist:6.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"25 Modules/Cab (192 Arch)", pos:"Cost-effective mid-to-long range plaza advertising billboard", posZh:"高性价比中远距户外广告大牌（192模组架构）" },
+  { id:"S4-P8", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P8", pitch:8.0, density:"15,625", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"120×120", res1000:"—", bright:"4000–4500", dist:8.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · Typhoon Rated", pos:"Highway unipole billboards & long-distance urban landmarks", posZh:"高速公路单立柱高炮与远距离地标大屏" },
+  { id:"S4-P10", series:"S4", seriesName:"Outdoor Advertising Fixed", seriesNameZh:"户外广告固装屏", model:"P10", pitch:10.0, density:"10,000", module:"320×160mm (3×6)", cab:"960×960mm Steel", res500:"96×96", res1000:"—", bright:"3600–4000", dist:10.0, pmax:980, pavg:392, ip:"IP65", weight:"960 Rear-Door", opt:"18 Modules/Cab · Ultra-Long View", pos:"Massive rooftop billboards & expressway signage (10m–50m+)", posZh:"超大面积楼顶广告与高速超远距标志屏" }
 ];
 
 /* ==================== STATE ==================== */
@@ -2135,6 +2145,9 @@ function openDrawer(id) {
   const m = MODELS.find(x => x.id === id);
   if (!m) return;
   activeDrawerModel = m;
+  document.getElementById('drawerPDF').href = 'assets/specs/xuxiang-' + seriesSlugs[m.series] + '.pdf';
+  document.getElementById('specDrawer').setAttribute('aria-hidden','false');
+  document.querySelector('.drawer-body').scrollTop = 0;
   document.getElementById('drawerSeriesTag').textContent = `${m.series} · ${lang==='en' ? m.seriesName.toUpperCase() : m.seriesNameZh}`;
   document.getElementById('drawerTitle').textContent = `${m.model} LED Display`;
   const imgUrl = SERIES_IMG[m.series];
@@ -2152,7 +2165,7 @@ function openDrawer(id) {
     [lang==='en'?'Optimal Viewing Distance':'最佳视距', `≥ ${m.dist} m`],
     [lang==='en'?'Power (Max / Avg)':'最大 / 平均功耗', `${m.pmax} / ${m.pavg} W/m²`],
     [lang==='en'?'Protection Rating':'防护等级', m.ip],
-    [lang==='en'?'Refresh & Grayscale':'刷新率与灰度', '≥3840Hz (7680Hz Opt.) · 14–16 bit PWM'],
+    [lang==='en'?'Refresh rate':'刷新率', {S1:'3840 Hz', S2:'≥7680 Hz', S3:lang==='en'?'≥3840 Hz · 7680 Hz optional':'≥3840 Hz · 可选 7680 Hz', S4:'3840 Hz'}[m.series]],
     [lang==='en'?'Mechanical Highlight':'结构特性', `${m.weight} · ${m.opt}`],
     [lang==='en'?'Factory QC Baseline':'出厂质检标准', '72h Dynamic Aging · Dead Pixel <0.0001']
   ];
@@ -2172,6 +2185,7 @@ function openDrawer(id) {
 }
 
 function closeDrawer() {
+  document.getElementById('specDrawer').setAttribute('aria-hidden','true');
   document.getElementById('drawerBackdrop').classList.remove('open');
   document.getElementById('specDrawer').classList.remove('open');
 }
@@ -2299,13 +2313,28 @@ function populateCalcModels() {
 
 function runCalculator() {
   const m = MODELS.find(x => x.id === document.getElementById('calcModel').value) || MODELS[0];
-  const targetW = Math.max(0.5, parseFloat(document.getElementById('calcWidth').value) || 4);
-  const targetH = Math.max(0.5, parseFloat(document.getElementById('calcHeight').value) || 3);
-  const volt = parseFloat(document.getElementById('calcVolt').value) || 220;
-  const [cw, ch] = document.getElementById('calcCabOpt').value.split('x').map(Number);
-
-  const cols = Math.max(1, Math.round(targetW / cw));
-  const rows = Math.max(1, Math.round(targetH / ch));
+  const field = id => document.getElementById(id);
+  const w = field('calcWidth'), h = field('calcHeight');
+  const volt = Number(field('calcVolt').value);
+  const [cw, ch] = field('calcCabOpt').value.split('x').map(Number);
+  const width = Math.round(w.valueAsNumber * 1000), height = Math.round(h.valueAsNumber * 1000);
+  const cwMM = Math.round(cw * 1000), chMM = Math.round(ch * 1000);
+  const cols = Math.floor(width / cwMM), rows = Math.floor(height / chMM);
+  const valid = w.validity.valid && h.validity.valid && Number.isFinite(width) && Number.isFinite(height);
+  const zh = lang === 'zh';
+  const note = field('fitNote');
+  field('calcTransfer').disabled = !valid || !cols || !rows;
+  if (field('calcTransfer').disabled) {
+    for (const el of document.querySelectorAll('.calc-results-grid [id^="out"]')) el.textContent = '—';
+    note.textContent = !valid
+      ? (zh ? '请输入有效净尺寸，宽度不超过 60 米，高度不超过 30 米，最多三位小数。' : 'Enter positive dimensions up to 60 m wide and 30 m high, with up to three decimal places.')
+      : (zh ? `净尺寸不足，单箱至少需要 ${cwMM} × ${chMM} mm。` : `One cabinet needs at least ${cwMM} × ${chMM} mm of clear space.`);
+    return false;
+  }
+  const dx = width % cwMM, dy = height % chMM;
+  note.textContent = dx || dy
+    ? (zh ? `剩余净宽 ${dx} mm，净高 ${dy} mm。再加一列或一行将超出对应尺寸。` : `Space remaining: ${dx} mm across and ${dy} mm vertically. Another column or row would exceed the available space.`)
+    : (zh ? '整箱刚好铺满净尺寸。' : 'The cabinet grid fits the clear space exactly.');
   const totalCabs = cols * rows;
   const actualW = cols * cw;
   const actualH = rows * ch;
@@ -2321,7 +2350,7 @@ function runCalculator() {
   const pMaxKw = (area * m.pmax) / 1000;
   const pAvgKw = (area * m.pavg) / 1000;
   const safetyAmps = ((area * m.pmax) / volt) * 1.25;
-  const minDist = (m.pitch * 0.8).toFixed(1);
+
 
   document.getElementById('outDim').textContent = `${actualW.toFixed(2)}m × ${actualH.toFixed(2)}m`;
   document.getElementById('outCabs').textContent = `${cols} × ${rows} = ${totalCabs} cabinets (${area.toFixed(2)} m²)`;
@@ -2330,10 +2359,12 @@ function runCalculator() {
   document.getElementById('outPower').textContent = `${pMaxKw.toFixed(2)} / ${pAvgKw.toFixed(2)} kW`;
   document.getElementById('outPowerSub').textContent = `${m.pmax} W/m² max · ${m.pavg} W/m² avg`;
   document.getElementById('outAmps').textContent = `${Math.ceil(safetyAmps)} A @ ${volt}V`;
-  document.getElementById('outViewDist').textContent = `Optimal ≥ ${m.dist}m (Min ≈ ${minDist}m)`;
+  document.getElementById('outViewDist').textContent = zh ? `建议视距 ≥ ${m.dist} m` : `Viewing distance ≥ ${m.dist} m`;
+  return true;
 }
 
 function sendCalcToRfq() {
+  if (!runCalculator()) return;
   const m = MODELS.find(x => x.id === document.getElementById('calcModel').value);
   const dim = document.getElementById('outDim').textContent;
   const cabs = document.getElementById('outCabs').textContent;
@@ -2343,7 +2374,7 @@ function sendCalcToRfq() {
 
   document.getElementById('rfqModel').value = `${m.model} ${m.seriesName}`;
   document.getElementById('rfqSize').value = `${dim} (${cabs})`;
-  document.getElementById('rfqNotes').value = `Auto-calculated spec: Resolution ${res} px | Power ${pwr} | Breaker ${amps}. Please provide CAD layout and EXW/FOB quotation.`;
+  document.getElementById('rfqNotes').value = `Clear space: ${document.getElementById('calcWidth').value} × ${document.getElementById('calcHeight').value} m | Resolution: ${res} px | Peak / average: ${pwr} | Estimated current: ${amps}. Please confirm layout, lead time, warranty and EXW/FOB pricing.`;
   document.getElementById('rfqSuccess').hidden = true;
   document.getElementById('project-inquiry').scrollIntoView({ behavior: 'smooth' });
 }
@@ -2482,7 +2513,7 @@ function closeSearch() { document.getElementById('searchModal').classList.remove
 function renderSearchResults() {
   const q = document.getElementById('searchInput').value.trim().toLowerCase();
   const hits = MODELS.filter(m =>
-    `${m.model} ${m.seriesName} ${m.seriesNameZh} ${m.cab} ${m.ip} ${m.pos} ${m.posZh}`.toLowerCase().includes(q)
+    `${m.model} P${m.pitch} ${m.seriesName} ${m.seriesNameZh} ${m.cab} ${m.ip} ${m.pos} ${m.posZh}`.toLowerCase().includes(q)
   ).slice(0, 12);
   document.getElementById('searchResults').innerHTML = hits.length
     ? hits.map(m => `
@@ -2549,12 +2580,15 @@ document.getElementById('copy-wechat').addEventListener('click', async () => {
 
 /* ==================== BILINGUAL EN / 中文 TOGGLE ==================== */
 const I18N_ZH = {
+  series_more: "系列详情与规格书 →", model_guide:"P1.53 会议室选型指南 →",
+  formula_note:"功耗按屏体面积估算，电流按最大功耗 ÷ 电压 × 1.25 估算。请由电气专业人员核定配电与保护方案。",
+  drawer_pdf:"下载系列规格书（PDF）",
   brand_sub: "深圳市旭翔光显科技有限公司",
   nav_home: "首页", nav_products: "产品中心 ▾", nav_solutions: "行业方案 ▾", nav_engineering: "控制系统与品控", nav_about: "关于旭翔",
   nav_calc: "面积与配电计算器", btn_search: "搜索", btn_rfq: "联系我们",
   hero_eyebrow: "2026 官方全系列 LED 技术架构 · 深圳源头工厂",
   hero_title: "面向全球工程项目的精密 LED 显示系统",
-  hero_desc: "深圳市旭翔光显专注 B2B 定制化 LED 显示屏制造，覆盖 25 款官方标准租赁与固装型号——全系标配 72 小时带电动态老化、CNC 箱体拼缝 ≤0.1mm 及广电级 7680Hz PWM 恒流驱动。",
+  hero_desc: "旭翔光显在深圳生产室内外 LED 显示屏，提供固装与舞台租赁两类产品。对比 25 款型号，按现场尺寸计算箱体数量和整屏分辨率，直接向工厂询价。",
   hero_cta_1: "浏览 25 款官方规格 →", hero_cta_2: "工程选型与配电计算",
   hero_caption: "深圳市旭翔光显科技有限公司 · 2026 官方技术体系",
   p2_title: "关于旭翔光显",
@@ -2579,23 +2613,23 @@ const I18N_ZH = {
   p3_lead: "点击任意硬件系列卡片筛选 2026 官方参数对照表，或点击表格任意型号打开侧滑技术规格书并一键带入询盘。",
   s1_title: "室内舞台租赁屏", s1_desc: "500×500 (7.5kg) / 500×1000mm (13.5kg) 超轻薄 CNC 压铸铝快装箱体，支持 ±10° 内外弧锁扣与可选 GOB 防护。",
   s2_title: "户外舞台租赁屏", s2_desc: "前后整屏 IP65 军工硅胶防水密封、4000 nits 强光清晰显示、5000:1 高对比度与 -20°C~60°C 宽温巡演耐候。",
-  s3_title: "室内商显固装屏", s3_desc: "640×480mm 4:3 黄金比例压铸铝箱，点对点拼接 16:9 2K/4K/8K，纯磁吸前维护、160° 广视角、无风扇零噪音。",
+  s3_title: "室内商显固装屏", s3_desc: "640 × 480 mm 箱体，磁吸前维护，无风扇散热。4 列 × 3 行可拼成 16:9 屏幕，实际分辨率由点间距决定。",
   s4_title: "户外广告固装屏", s4_desc: "960×960mm 工业级防腐冷轧钣金箱体，后开门双百叶窗风道散热，兼容 320×160 与 192×192 双模组架构。",
   tab_all: "全部 25 款型号", tab_s1: "系列 01 · 室内租赁 (9)", tab_s2: "系列 02 · 户外租赁 (4)", tab_s3: "系列 03 · 室内固装 (5)", tab_s4: "系列 04 · 户外固装 (7)",
   view_table: "参数矩阵表", view_cards: "工程卡片",
   p4_eyebrow: "04 / 行业场景与工程计算",
   p4_title: "围绕真实视距与安装环境定制方案",
-  p4_lead: "点击展开四大核心应用场景，并使用下方工程计算器一键换算实际箱体排布、整屏分辨率、功耗与安全空开电流。",
-  app0_title: "政企高端会议室与指挥调度中心", app0_desc: "微间距 4K/8K 无缝拼墙，完全零风扇静音运行、160° 超宽视角与磁吸前维护，极致节省墙面厚度。",
-  app1_title: "全球品牌发布会与室内巡演舞台", app1_desc: "支持 ±10° 弧形拼接与 3840–7680Hz 广电级高刷新，手机及摄像机直拍无水波纹与扫描线。",
+  p4_lead: "浏览四种应用场景，按现场可用尺寸计算箱体排布、整屏分辨率和预计功耗。",
+  app0_title: "政企高端会议室与指挥调度中心", app0_desc: "按最近座位距离和演示文稿的精细程度选择点间距。采用磁吸前维护，可在屏幕正面更换模组。",
+  app1_title: "全球品牌发布会与室内巡演舞台", app1_desc: "室内租赁箱体支持 ±10° 弧形拼接，刷新率为 3840 Hz。演出前请按现场机位和快门设置试拍。",
   app2_title: "户外万人音乐节与强光露天路演", app2_desc: "4000 nits 烈日直视清晰可见，前后全 IP65 防暴雨密封，标配高弹 EVA 减震航空箱适应高频转场。",
   app3_title: "城市商圈地标与裸眼 3D 转角巨幕", app3_desc: "抗台风 960×960mm 防腐钢箱，支持 90° 无缝转角拼接，3600–5000 nits 强光穿透与沿海防盐雾防护。",
   app_btn: "查看对应主力系列 →",
   calc_eyebrow: "工程速算工具", calc_title: "屏幕尺寸、分辨率与配电负荷计算器",
-  calc_sub: "严格依据 2026 技术手册第 12 页工程公式，自动取整箱体排布并计算 1.25× 冷态启动安全空开电流。",
-  lbl_series: "产品系列", lbl_model: "官方型号与点间距", lbl_width: "目标宽度（米）", lbl_height: "目标高度（米）",
+  calc_sub: "请先扣除边框和安装间隙，再输入可用净尺寸。结果按不超出宽高的最大完整箱体阵列计算。",
+  lbl_series: "产品系列", lbl_model: "官方型号与点间距", lbl_width: "可用净宽（米）", lbl_height: "可用净高（米）",
   lbl_cab: "箱体规格", lbl_volt: "供电电网标准",
-  res_matrix: "实际拼装尺寸与箱体数", res_res: "整屏物理分辨率", res_power: "最大 / 平均总功耗", res_breaker: "建议空开安全电流 (1.25×)",
+  res_matrix: "实际拼装尺寸与箱体数", res_res: "整屏物理分辨率", res_power: "最大 / 平均总功耗", res_breaker: "预估电流（1.25×）",
   btn_send_calc: "将当前计算方案带入工程报价单 →",
   p5_eyebrow: "05 / 控制系统与品质基线",
   p5_title: "播控信号拓扑与全系强制工程规范",
@@ -2608,7 +2642,7 @@ const I18N_ZH = {
   b1_3: "耐压 1500V 1 分钟无击穿，对地泄漏电流 ≤3.5mA，防雷接地电阻 ≤0.1Ω。",
   b2_title: "广电级 PWM 驱动与灰度表现",
   b2_1: "全系标配高阶 PWM 恒流驱动 IC，内置消隐电路，彻底消除鬼影、十字架与毛刺。",
-  b2_2: "默认 ≥3840Hz 高刷新（支持升级 7680Hz），60fps 换帧频率，拍摄无频闪水波纹。",
+  b2_2: "室内租赁与户外固装为 3840 Hz，户外租赁为 ≥7680 Hz，室内固装为 ≥3840 Hz，可选 7680 Hz。",
   b2_3: "14–16 bit (65,536 阶) 细腻灰度，低亮高灰技术确保暗场画面层次分明。",
   b3_title: "72 小时动态老化与极端耐候",
   b3_1: "100% 整屏 72 小时带电动态老化，覆盖白场、纯色扫描与高动态视频三重检验。",
@@ -2641,13 +2675,44 @@ function toggleLang() {
     const key = el.dataset.i18n;
     if (dict[key]) el.textContent = dict[key];
   });
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   renderModels();
+  runCalculator();
 }
 
 /* ==================== INIT ==================== */
 renderModels();
 populateCalcModels();
 setTopology('sync');
+const seriesSlugs = {S1:'indoor-rental', S2:'outdoor-rental', S3:'indoor-fixed', S4:'outdoor-fixed'};
+function followProductLink() {
+  const [route, pitch, cabinet, size] = location.hash.slice(1).split('/');
+  const series = Object.keys(seriesSlugs).find(s => [`spec-${seriesSlugs[s]}`, `layout-${seriesSlugs[s]}`].includes(route));
+  const model = MODELS.find(m => m.series === series && (m.model === pitch || m.id === series + '-' + pitch));
+  if (!model) return;
+  selectSeries(series);
+  if (route.startsWith('spec-')) {
+    document.getElementById('page3').scrollIntoView({behavior:'instant'});
+    openDrawer(model.id);
+    return;
+  }
+  if (!/^\d+x\d+$/.test(size)) return;
+  closeDrawer();
+  document.getElementById('calcSeries').value = series;
+  populateCalcModels();
+  document.getElementById('calcModel').value = model.id;
+  const options = document.getElementById('calcCabOpt');
+  const choice = [...options.options].find(o => o.value.split('x').map(v => Math.round(v*1000)).join('x') === cabinet);
+  if (!choice) return;
+  options.value = choice.value;
+  const [width,height] = size.split('x').map(Number);
+  document.getElementById('calcWidth').value = width / 1000;
+  document.getElementById('calcHeight').value = height / 1000;
+  runCalculator();
+  document.getElementById('calculator').scrollIntoView({behavior:'instant'});
+}
+window.addEventListener('hashchange',followProductLink);
+followProductLink();
 </script>
 </body>
 </html>
