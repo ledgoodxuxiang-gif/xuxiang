@@ -71,3 +71,16 @@ body { --blue:#164b91; --paper:#fff; background:white; color:#101b2c; }
 #models,#layouts,#quote {scroll-margin-top:110px}
 .series-workbench > *, .series-hero > * {min-width:0}
 @media(max-width:550px){.series-matrix {table-layout:fixed;overflow-wrap:anywhere}.series-matrix th:first-child{width:26%}.series-matrix thead th{font-size:.8rem}.series-copy h1{font-size:clamp(2rem,10vw,2.8rem)}.example-heading{flex-wrap:wrap}.series-footer{flex-wrap:wrap}}
+
+.copy-template {font:inherit;font-weight:600;background:white;color:#164b91;border:1px solid #92abc5;padding:.65rem 1rem;cursor:pointer;border-radius:.25rem}
+.copy-template:hover,.copy-template:focus-visible {background:#164b91;color:white}
+.copy-fallback {width:100%;min-width:0;padding:.8rem;font:inherit;font-size:.94rem}
+.copy-status {font-size:.92rem;color:#154573}
+.copy-status:empty {display:none}
+.quote-channels {min-width:0;max-width:100%}
+.buyer a {overflow-wrap:anywhere}
+.series-workbench h2 {line-height:1.13}
+.series-workbench .example h2 {line-height:1.25}
+.example dd {overflow-wrap:anywhere}
+.series-path {flex-wrap:wrap}
+@media(max-width:600px){.example dl div{flex-wrap:wrap}.example dd{margin-left:auto}.series-path{gap:.4rem}.quote-channels{width:100%}}
