@@ -25,7 +25,7 @@ html { scroll-padding-top: 96px; }
 .mast-inner { min-height: 78px; gap: 2rem; }
 .identity { display: block; margin-right: auto; }
 .logo { display: block; width: 110px; aspect-ratio: 168 / 93; }
-.logo { background-image: url("assets/xuxiang-product-sheet.png"); background-repeat: no-repeat; mix-blend-mode: multiply; }
+.logo { background-image: url("assets/xuxiang-logo.png"); background-repeat: no-repeat; mix-blend-mode: multiply; }
 .logo { background-size: 1013.1% auto; background-position: 21.25% 13.05%; }
 nav { gap: clamp(1rem, 3vw, 3rem); }
 nav a { text-decoration: none; font-weight: 590; }

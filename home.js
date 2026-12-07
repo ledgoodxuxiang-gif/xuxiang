@@ -97,7 +97,7 @@ const guidePaths = {
   "S4-P4": "products/p4-outdoor-fixed-led-display.html"
 };
 function modelLink(m) {
-  const href = guidePaths[m.id] || '/#spec-' + seriesSlugs[m.series] + '/' + m.model;
+  const href = guidePaths[m.id] || 'engineering.html#spec-' + seriesSlugs[m.series] + '/' + m.model;
   return `<a class="model-link" href="${href}" onclick="event.stopPropagation(); if(!guidePaths['${m.id}']){event.preventDefault();openDrawer('${m.id}')}">${m.model}</a>`;
 }
 function renderModels() {
@@ -262,50 +262,6 @@ if ('IntersectionObserver' in window) {
     frame.classList.add('motion-frame');
     entrance.observe(frame);
   }
-}
-
-// Start when the figures themselves are visible, including on stacked mobile layouts.
-if ('IntersectionObserver' in window) {
-  const grid = document.querySelector('.kpi-grid');
-  const figures = Array.from(grid.querySelectorAll('[data-target]'), node => ({
-    node, target: Number(node.dataset.target)
-  }));
-  const formatter = new Intl.NumberFormat('en-US');
-  const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
-  let frameId = 0;
-  let played = false;
-  function paintFigures(progress) {
-    for (const {node, target} of figures) {
-      const text = formatter.format(Math.floor(target * progress));
-      if (node.textContent !== text) node.textContent = text;
-    }
-  }
-  function finishFigures() {
-    cancelAnimationFrame(frameId);
-    paintFigures(1);
-  }
-  motionPreference.addEventListener('change', () => {
-    if (motionPreference.matches) finishFigures();
-  });
-  const counterObserver = new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) {
-      finishFigures();
-      played = false;
-      return;
-    }
-    if (played || entry.intersectionRatio < .15) return;
-    played = true;
-    if (motionPreference.matches) return;
-    const start = performance.now() + 140;
-    paintFigures(0);
-    function tick(now) {
-      const t = Math.max(0, Math.min(1, (now - start) / 2200));
-      paintFigures(t * t * (3 - 2 * t));
-      if (t < 1) frameId = requestAnimationFrame(tick);
-    }
-    frameId = requestAnimationFrame(tick);
-  }, {threshold: [0, .15]});
-  counterObserver.observe(grid);
 }
 
 /* ==================== ENGINEERING CALCULATOR ==================== */
