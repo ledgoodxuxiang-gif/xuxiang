@@ -1,0 +1,120 @@
+.xx-field{color:#fff;background:#0c1829}
+.xx-head{margin-bottom:clamp(25px,4vh,56px)}
+.xx-head h2{font-size:clamp(38px,3.7vw,72px);margin:13px 0 16px;line-height:1.08}
+.xx-head p,.xx-copy p,.xx-answers p{font-size:clamp(15px,1.04vw,19px);line-height:1.62;color:#455775}
+.xx-head p{max-width:68ch}
+.xx-field .kicker,.xx-field .xx-label{color:#82b6ff}
+.xx-field .xx-head p,.xx-field .xx-copy p{color:#c3cede}
+.xx-cases,.xx-videos{display:grid;gap:clamp(16px,1.7vw,36px);grid-template-columns:repeat(3,minmax(0,1fr))}
+.xx-cases article{display:flex;flex-direction:column;background:#15263b}
+.xx-photo,.xx-film{display:block;position:relative;overflow:hidden;background:#142338;aspect-ratio:16/10}
+.xx-photo img,.xx-film img{width:100%;height:100%;object-fit:cover;transition:transform .95s var(--ease)}
+.xx-photo:hover img,.xx-movie:hover img{transform:scale(1.045)}
+.xx-photo i,.xx-play{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;color:white;background:#05132cbf;position:absolute;right:16px;bottom:16px;transition:background .3s,transform .45s}
+.xx-photo:hover i,.xx-movie:hover .xx-play{background:var(--blue);transform:scale(1.08)}
+.xx-copy{display:flex;flex-direction:column;flex:1;padding:clamp(18px,1.7vw,32px)}
+.xx-label{font-weight:600;text-transform:uppercase;font-size:12px;letter-spacing:.095em}
+.xx-copy h3{margin:12px 0;line-height:1.16}
+.xx-copy p{margin-bottom:22px}
+.xx-link{display:inline-flex;width:fit-content;align-items:center;gap:12px;font-size:15px;font-weight:600;color:var(--blue)}
+.xx-link .ic{width:19px;transition:transform .3s}
+.xx-link:hover .ic{transform:translateX(4px)}
+.xx-copy .xx-link{color:#fff;margin-top:auto}
+.xx-videos{grid-template-columns:repeat(4,minmax(0,1fr))}
+.xx-film{aspect-ratio:4/3}
+.xx-film img{object-position:50% 69%}
+.xx-movie:first-child img{object-position:50% 37%}
+.xx-movie:nth-child(2) img{object-position:50% 55%}
+.xx-film:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(20deg,#0216356e,transparent 57%)}
+.xx-play{left:16px;right:auto;z-index:2;background:white;color:var(--blue);width:46px;height:46px}
+.xx-play svg{width:19px;margin-left:2px}
+.xx-movie:hover .xx-play{color:#fff}
+.xx-caption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:19px 0;font-size:clamp(17px,1.32vw,26px);font-weight:600;letter-spacing:-.026em;border-bottom:1px solid var(--line)}
+.xx-caption .ic{color:var(--blue);width:18px}
+.xx-request{display:flex;align-items:center;gap:30px;flex-wrap:wrap;margin-top:clamp(30px,5vh,72px)}
+.xx-faq-wrap{display:grid;grid-template-columns:.78fr 1.32fr;gap:8vw;align-items:start}
+.xx-faq .xx-head h2{max-width:11ch;line-height:1.09}
+.xx-faq .xx-head .xx-link{margin-top:22px}
+.xx-answers summary{line-height:1.36;font-size:clamp(17px,1.3vw,24px);padding:clamp(18px,2.65vh,33px) 0;justify-content:space-between}
+.xx-answers summary .ic{color:var(--blue)}
+.xx-answers details[open] summary{color:var(--blue)}
+.xx-answers details[open] summary .ic{transform:rotate(45deg)}
+.xx-answers details>div{display:flex;gap:12px 24px;flex-wrap:wrap;padding:16px 0 26px}
+.xx-answers p{padding:0 24px 0 0;max-width:71ch}
+#xx-media{width:min(91vw,1050px);margin:auto;max-height:94svh;padding:0;background:#0c1829;color:white;overscroll-behavior:contain}
+#xx-media::backdrop{background:#020c1ede}
+.xx-bar{padding:10px 12px 10px 20px}
+#xx-dismiss{display:grid;place-content:center;width:42px;height:42px}
+#xx-content img{max-height:77svh;object-fit:contain;background:#060d17}
+#xx-content iframe{width:100%;display:block;border:0;aspect-ratio:16/9;max-height:68svh;background:black}
+#xx-source{color:white;margin:16px 20px}
+#xx-source[hidden]{display:none}
+@media(min-width:1061px) and (max-height:800px){
+ .xx-field.full{padding-block:35px}
+ .xx-field .xx-head{margin-bottom:20px}
+ .xx-field .xx-head h2{font-size:38px;margin:10px 0}
+ .xx-photo{aspect-ratio:1.95}
+ .xx-copy{padding:17px 21px}
+ .xx-copy h3{margin:8px 0}
+ .xx-copy p{font-size:14px;margin-bottom:14px}
+}
+@media(max-width:1060px){
+ .xx-faq-wrap{gap:4vw}
+ .xx-cases,.xx-videos{gap:16px}
+ .xx-cases h3{font-size:21px}
+ .xx-film{aspect-ratio:1}
+ .xx-caption{font-size:16px}
+}
+@media(max-width:900px){
+ .xx-videos{grid-template-columns:repeat(2,1fr);row-gap:26px}
+ .xx-film{aspect-ratio:4/3}
+ .xx-cases{grid-template-columns:1fr}
+ .xx-cases article{display:grid;grid-template-columns:43% 1fr}
+ .xx-photo{height:100%;width:100%;aspect-ratio:auto}
+ .xx-photo img{position:absolute;inset:0}
+ .xx-faq-wrap{display:block}
+ .xx-faq .xx-head h2{max-width:none}
+}
+@media(max-width:600px){
+ .xx-cases article{display:flex}
+ .xx-photo{aspect-ratio:16/10;height:auto}
+ .xx-head h2{font-size:34px}
+ .xx-copy p{margin-bottom:16px}
+ .xx-request{gap:20px}
+ .xx-request .cta{margin-top:0}
+ .xx-caption{align-items:flex-start;min-height:62px;font-size:15px;letter-spacing:-.015em;padding:12px 0;gap:6px}
+ .xx-caption .ic{width:14px;height:16px}
+ .xx-film{aspect-ratio:4/5}
+ .xx-play{bottom:10px;left:10px;width:36px;height:36px}
+ .xx-play svg{width:16px}
+ .xx-videos{gap:17px 12px}
+ .xx-answers p{padding-right:0}
+ #xx-content iframe{aspect-ratio:9/14}
+}
+
+.xx-actions,.xx-demo,.xx-toggle,.xx-bar{display:flex;align-items:center}
+.xx-actions,.xx-bar{justify-content:space-between}
+.xx-actions{gap:10px 14px;flex-wrap:wrap;margin-top:auto}
+.xx-demo{gap:8px;font-size:14px;color:#c4dcff}
+.xx-demo .xx-play{position:static;width:24px;height:24px}
+.xx-demo .xx-play svg{width:11px}
+.xx-toggle{gap:29px;border-bottom:1px solid var(--line);margin-bottom:23px}
+.xx-toggle button{padding:0 0 12px;font-weight:600;color:#566782;font-size:16px;position:relative}
+.xx-toggle button[aria-pressed=true]{color:var(--blue);box-shadow:0 2px var(--blue)}
+.xx-videos[hidden]{display:none}
+#visit-photos .xx-film img{object-position:center}
+#visit-photos .xx-film:before{display:none}
+#xx-content video{background:#060d17;display:block;width:100%;max-height:78svh;object-fit:contain}
+#xx-content img{width:100%}
+#xx-media:has(video){width:fit-content;max-width:93vw}
+#xx-content video{width:auto;max-width:100%;margin:auto}
+#xx-media:has(video) .xx-bar{min-width:min(320px,90vw)}
+@media(max-width:600px){
+ #visit-photos .xx-film{aspect-ratio:4/3}
+ .xx-toggle{gap:24px}
+ .xx-toggle button{font-size:15px}
+}
+
+@media(min-width:1061px){.xx-mobile{display:none}}
+@media(max-width:1060px){nav.open .xx-mobile{display:block}}
+#visit-photos .xx-film img{object-position:50% 42%}
